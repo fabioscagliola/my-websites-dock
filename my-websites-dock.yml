@@ -9,11 +9,8 @@
         path: "./websites/{{ item }}/contents"
         state: directory
       loop:
-        - assessyoursecurity.com
-        - bloodbankhub.com
         - fabioscagliola.com
         - laurabernasconi.com
-        - notforprof.it
         - nothence.com
         - pmmv.nothence.com
         - step.fabioscagliola.com
@@ -25,11 +22,8 @@
         src: "~/Library/CloudStorage/OneDrive-TheCodeTailorsSL/Data/certificates/{{ item }}/{{ item }}.crt"
         dest: "./websites/{{ item }}"
       loop:
-        - assessyoursecurity.com
-        - bloodbankhub.com
         - fabioscagliola.com
         - laurabernasconi.com
-        - notforprof.it
         - nothence.com
         - thecodetailors.com
         - thesoftwaretailors.com
@@ -39,11 +33,8 @@
         src: "~/Library/CloudStorage/OneDrive-TheCodeTailorsSL/Data/certificates/{{ item }}/{{ item }}.key"
         dest: "./websites/{{ item }}"
       loop:
-        - assessyoursecurity.com
-        - bloodbankhub.com
         - fabioscagliola.com
         - laurabernasconi.com
-        - notforprof.it
         - nothence.com
         - thecodetailors.com
         - thesoftwaretailors.com
@@ -58,16 +49,10 @@
         repo: "{{ item.repo }}"
         dest: "/tmp/my-websites-dock/{{ item.dest }}"
       loop:
-        - repo: git@ssh.dev.azure.com:v3/TheSoftwareTailors/Assess%20Your%20Security/Assess%20Your%20Security
-          dest: assessyoursecurity.com
-        - repo: git@ssh.dev.azure.com:v3/TheSoftwareTailors/Blood%20Bank%20Hub/Blood%20Bank%20Hub
-          dest: bloodbankhub.com
         - repo: git@github.com:fabioscagliola/my-site-and-blog.git
           dest: fabioscagliola.com
         - repo: git@github.com:fabioscagliola/bernie.git
           dest: laurabernasconi.com
-        - repo: git@ssh.dev.azure.com:v3/TheSoftwareTailors/Not%20For%20Prof.it/Not%20For%20Prof.it
-          dest: notforprof.it
         - repo: git@github.com:fabioscagliola/Nothence.git
           dest: nothence.com
         - repo: git@github.com:fabioscagliola/pmmv.git
@@ -93,16 +78,10 @@
         src: "{{ item.source }}/"
         dest: "./websites/{{ item.target }}/contents"
       loop:
-        - source: /tmp/my-websites-dock/assessyoursecurity.com/AssessYourSecuritySite
-          target: assessyoursecurity.com
-        - source: /tmp/my-websites-dock/bloodbankhub.com/BloodBankHubSite
-          target: bloodbankhub.com
         - source: /tmp/my-websites-dock/fabioscagliola.com/fabioscagliola/public
           target: fabioscagliola.com
         - source: /tmp/my-websites-dock/laurabernasconi.com/website/public
           target: laurabernasconi.com
-        - source: /tmp/my-websites-dock/notforprof.it/NotForProfSite
-          target: notforprof.it
         - source: /tmp/my-websites-dock/nothence.com/nothence/public
           target: nothence.com
         - source: /tmp/my-websites-dock/pmmv.nothence.com/contents
