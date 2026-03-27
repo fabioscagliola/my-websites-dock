@@ -15,7 +15,6 @@
         - pmmv.nothence.com
         - step.fabioscagliola.com
         - thecodetailors.com
-        - thesoftwaretailors.com
 
     - name: Copy the .crt files
       ansible.builtin.copy:
@@ -26,7 +25,6 @@
         - laurabernasconi.com
         - nothence.com
         - thecodetailors.com
-        - thesoftwaretailors.com
 
     - name: Copy the .key files
       ansible.builtin.copy:
@@ -37,7 +35,6 @@
         - laurabernasconi.com
         - nothence.com
         - thecodetailors.com
-        - thesoftwaretailors.com
 
     - name: Create a temporary folder
       ansible.builtin.file:
@@ -61,8 +58,6 @@
           dest: step.fabioscagliola.com
         - repo: git@github.com:fabioscagliola/TheCodeTailors.git
           dest: thecodetailors.com
-        - repo: git@ssh.dev.azure.com:v3/TheSoftwareTailors/Website/Website
-          dest: thesoftwaretailors.com
 
     - name: Build the websites made with Hugo
       command: hugo build -F
@@ -90,8 +85,6 @@
           target: step.fabioscagliola.com
         - source: /tmp/my-websites-dock/thecodetailors.com/site
           target: thecodetailors.com
-        - source: /tmp/my-websites-dock/thesoftwaretailors.com/TheSoftwareTailorsSite
-          target: thesoftwaretailors.com
 
     - name: Compress the websites folders
       ansible.builtin.archive:
