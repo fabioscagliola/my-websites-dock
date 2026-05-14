@@ -15,6 +15,7 @@
         - pmmv.nothence.com
         - step.fabioscagliola.com
         - thecodetailors.com
+        - scaher.com
 
     - name: Copy the .crt files
       ansible.builtin.copy:
@@ -58,6 +59,8 @@
           dest: step.fabioscagliola.com
         - repo: git@github.com:fabioscagliola/TheCodeTailors.git
           dest: thecodetailors.com
+        - repo: git@github.com:fabioscagliola/SCAHER.git
+          dest: scaher.com
 
     - name: Build the websites made with Hugo
       command: hugo build -F
@@ -85,6 +88,8 @@
           target: step.fabioscagliola.com
         - source: /tmp/my-websites-dock/thecodetailors.com/site
           target: thecodetailors.com
+        - source: /tmp/my-websites-dock/scaher.com/site
+          target: scaher.com
 
     - name: Compress the websites folders
       ansible.builtin.archive:
