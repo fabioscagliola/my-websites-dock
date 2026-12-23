@@ -57,7 +57,7 @@
           dest: pmmv.nothence.com
         - repo: git@github.com:fabioscagliola/Step.git
           dest: step.fabioscagliola.com
-        - repo: git@github.com:fabioscagliola/TheCodeTailors.git
+        - repo: git@github.com:The-Code-Tailors/TheCodeTailors.git
           dest: thecodetailors.com
         - repo: git@github.com:fabioscagliola/SCAHER.git
           dest: scaher.com
@@ -70,6 +70,7 @@
         - /tmp/my-websites-dock/fabioscagliola.com/fabioscagliola
         - /tmp/my-websites-dock/laurabernasconi.com/website
         - /tmp/my-websites-dock/nothence.com/nothence
+        - /tmp/my-websites-dock/thecodetailors.com/site
 
     - name: Copy the contents of the websites from the temporary folder
       ansible.builtin.copy:
@@ -86,7 +87,7 @@
           target: pmmv.nothence.com
         - source: /tmp/my-websites-dock/step.fabioscagliola.com/src
           target: step.fabioscagliola.com
-        - source: /tmp/my-websites-dock/thecodetailors.com/site
+        - source: /tmp/my-websites-dock/thecodetailors.com/site/public
           target: thecodetailors.com
         - source: /tmp/my-websites-dock/scaher.com/site
           target: scaher.com
